@@ -1,20 +1,20 @@
 {
-  "name": "eppo_server_sdk",
-  "package": "eppo-server-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة eppo_server_sdk — مكتبة eppo_client للغة APL للغة APL",
-  "description": "مكتبة eppo_client للغة APL. كلمات عربية للغة APL تلف حزمة eppo_client.",
-  "entry": "eppo_server_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "eppo-server-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "eppo_server_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-eppo_server_sdk"
+ "name": "eppo_server_sdk",
+ "package": "eppo-server-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة eppo_server_sdk للغة APL",
+ "description": "مكتبة eppo_client للغة APL. كلمات عربية للغة APL تلف حزمة eppo_client.",
+ "entry": "eppo_server_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "eppo-server-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "eppo_server_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-eppo_server_sdk"
 }
